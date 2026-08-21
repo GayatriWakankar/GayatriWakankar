@@ -61,6 +61,26 @@
 * Generates an organized academic schedule
 
 ---
+📜 Certifications
+
+✅ Python Programming | Microsoft Skill Up
+
+✅ Power BI | Microsoft Skill Up 
+
+✅ Data Science | Skillected
+
+✅ Data Analytics | Deloite
+
+---
+
+
+🏆 Achievements
+
+👨‍💻 Organized Quick Quiz Coding Competition,  Managed participation of 150+ students.
+
+👨‍💻 Coordinated event activities and ensured smooth execution with the organizing team.
+
+---
 
 ## 📊 Data Science & Analytics
 
@@ -110,4 +130,4 @@ Machine Learning    ██████████████        75%
 
 ⭐ Thanks for visiting my profile!
 
--->
+
